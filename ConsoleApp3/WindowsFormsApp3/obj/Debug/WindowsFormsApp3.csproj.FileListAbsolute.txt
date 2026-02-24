@@ -1,0 +1,10 @@
+C:\Users\Sardor\source\repos\ConsoleApp3\WindowsFormsApp3\bin\Debug\WindowsFormsApp3.exe.config
+C:\Users\Sardor\source\repos\ConsoleApp3\WindowsFormsApp3\bin\Debug\WindowsFormsApp3.exe
+C:\Users\Sardor\source\repos\ConsoleApp3\WindowsFormsApp3\bin\Debug\WindowsFormsApp3.pdb
+C:\Users\Sardor\source\repos\ConsoleApp3\WindowsFormsApp3\obj\Debug\WindowsFormsApp3.csproj.AssemblyReference.cache
+C:\Users\Sardor\source\repos\ConsoleApp3\WindowsFormsApp3\obj\Debug\WindowsFormsApp3.Form3.resources
+C:\Users\Sardor\source\repos\ConsoleApp3\WindowsFormsApp3\obj\Debug\WindowsFormsApp3.Properties.Resources.resources
+C:\Users\Sardor\source\repos\ConsoleApp3\WindowsFormsApp3\obj\Debug\WindowsFormsApp3.csproj.GenerateResource.cache
+C:\Users\Sardor\source\repos\ConsoleApp3\WindowsFormsApp3\obj\Debug\WindowsFormsApp3.csproj.CoreCompileInputs.cache
+C:\Users\Sardor\source\repos\ConsoleApp3\WindowsFormsApp3\obj\Debug\WindowsFormsApp3.exe
+C:\Users\Sardor\source\repos\ConsoleApp3\WindowsFormsApp3\obj\Debug\WindowsFormsApp3.pdb

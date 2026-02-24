@@ -1,0 +1,5 @@
+C:\Users\Sardor\source\repos\ConsoleApp6\WindowsFormsApp7\obj\Debug\WindowsFormsApp7.csproj.AssemblyReference.cache
+C:\Users\Sardor\source\repos\ConsoleApp6\WindowsFormsApp7\obj\Debug\WindowsFormsApp6.Form6.resources
+C:\Users\Sardor\source\repos\ConsoleApp6\WindowsFormsApp7\obj\Debug\WindowsFormsApp7.Properties.Resources.resources
+C:\Users\Sardor\source\repos\ConsoleApp6\WindowsFormsApp7\obj\Debug\WindowsFormsApp7.csproj.GenerateResource.cache
+C:\Users\Sardor\source\repos\ConsoleApp6\WindowsFormsApp7\obj\Debug\WindowsFormsApp7.csproj.CoreCompileInputs.cache

@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 16
+VisualStudioVersion = 16.0.35706.149
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ConsoleApp5", "ConsoleApp5\ConsoleApp5.csproj", "{43F2C968-FC9C-48CA-847F-49C9706D5E40}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WindowsFormsApp5", "WindowsFormsApp5\WindowsFormsApp5.csproj", "{6F183B67-A871-481E-B817-FBA637063B62}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{43F2C968-FC9C-48CA-847F-49C9706D5E40}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{43F2C968-FC9C-48CA-847F-49C9706D5E40}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{43F2C968-FC9C-48CA-847F-49C9706D5E40}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{43F2C968-FC9C-48CA-847F-49C9706D5E40}.Release|Any CPU.Build.0 = Release|Any CPU
+		{6F183B67-A871-481E-B817-FBA637063B62}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6F183B67-A871-481E-B817-FBA637063B62}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6F183B67-A871-481E-B817-FBA637063B62}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6F183B67-A871-481E-B817-FBA637063B62}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {AE50659C-DE9F-44CA-9F32-4D770C23A009}
+	EndGlobalSection
+EndGlobal

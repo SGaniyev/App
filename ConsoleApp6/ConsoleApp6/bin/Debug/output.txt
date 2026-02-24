@@ -1,0 +1,8 @@
+Perimetri: 12
+Yuzasi: 6
+Ichki doira radiusi: 1
+Tashqi doira radiusi: 2.5
+Balandliklar:
+2.4
+4
+3
